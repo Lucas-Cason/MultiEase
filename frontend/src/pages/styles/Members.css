@@ -1,0 +1,85 @@
+.members-page {
+  display: flex;
+  justify-content: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 6rem 2rem 2rem;
+}
+
+/* Card com efeito vidro */
+.members-section {
+  flex: 1;
+  width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  color: #222;
+}
+
+/* Título das seções */
+.members-section h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #8023D0;
+}
+
+.members-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.members-section li {
+  margin-bottom: 0.5rem 0;
+  font-size: 1rem;
+}
+
+/* Grupos de formulário */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+}
+
+/* Inputs */
+.members-section input,
+.members-section select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s ease;
+  font-size: 1rem;
+}
+
+.members-section input:focus,
+.members-section select:focus {
+  border-color: #8023D0;
+}
+
+/* Botão */
+.members-section button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #8023D0;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.members-section button:hover {
+  background-color: #5e18a0;
+}

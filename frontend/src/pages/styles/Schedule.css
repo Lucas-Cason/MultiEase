@@ -1,0 +1,101 @@
+.schedule-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 6rem 2rem 2rem;
+}
+
+/* Card estilo vidro */
+.schedule-section {
+  flex: 1;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  color: #222;
+}
+
+/* Título */
+.schedule-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #8023D0;
+}
+
+/* Filtros */
+.filters {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.filters label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  display: block;
+  text-align: center;
+  color: #8023D0;
+}
+
+.filters select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.2s ease;
+  font-size: 1rem;
+  min-width: 150px;
+}
+
+.filters select:focus {
+  border-color: #8023D0;
+}
+
+/* Tabela */
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.schedule-table th,
+.schedule-table td {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+
+.schedule-table th {
+  background: rgba(255, 255, 255, 0.25);
+  color: #8023D0;
+  font-weight: bold;
+}
+
+.schedule-table tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.schedule-table select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.2s ease;
+  font-size: 1rem;
+}
+
+.schedule-table select:focus {
+  border-color: #8023D0;
+}
+
+.schedule-table td:first-child {
+  color: #fc9803;
+  font-weight: bold;
+}

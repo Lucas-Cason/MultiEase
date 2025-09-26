@@ -1,0 +1,40 @@
+.app-header {
+   background: rgba(255, 255, 255, 0.1);
+   border-radius: 0;
+   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+   padding: 1rem 2rem;
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   z-index: 10;
+   -webkit-backdrop-filter: blur(7px);
+   backdrop-filter: blur(7px);
+   border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.app-header ul {
+   display: flex;
+   gap: 2rem;
+   list-style: none;
+   padding: 0;
+   margin: 0;
+}
+
+.app-header li {
+   cursor: pointer;
+   font-weight: bold;
+   color: #000000;
+   transition: color 0.3s ease;
+}
+
+.app-header li:hover {
+   color: #8023D0;
+}
+
+.logo-header {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+}

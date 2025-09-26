@@ -1,0 +1,48 @@
+.tutorial-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4rem 2rem 2rem;
+}
+
+.tutorial-section {
+  flex: 1;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.15);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  color: #222;
+}
+
+.tutorial-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  border-bottom: 3px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.tutorial-section h3 {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  color: #444;
+  border-left: 4px solid #8023D0;
+  padding-left: 0.5rem;
+}
+
+.tutorial-section ol,
+.tutorial-section ul {
+  margin: 1rem 0 1rem 1.5rem;
+}
+
+.tutorial-section li {
+  margin-bottom: 0.6rem;
+}
+
+.tutorial-section strong {
+  color: #5c0fa0;
+}
